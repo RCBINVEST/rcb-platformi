@@ -1,0 +1,7 @@
+{
+  "name": "RCB Platform",
+  "description": "منصة RCB للاستثمار الرقمي - نظام اشتراكات، إيداع، سحب، ونظام إحالة متقدم بتصميم موبايل أولاً.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
